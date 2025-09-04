@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0f0f0;
+}
+
+.board {
+    width: 400px;
+    margin: 20px;
+}
+
+.controls {
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Kustomisasi warna papan catur */
+.maroon .white-1e1d7 {
+    background-color: #f0d9b5;
+    color: #b58863;
+}
+
+.maroon .black-3c85d {
+    background-color: #800000; /* Warna marun */
+    color: #f0d9b5;
+}

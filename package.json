@@ -1,0 +1,13 @@
+{
+  "name": "catur-online",
+  "version": "1.0.0",
+  "description": "Game catur online sederhana",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "socket.io": "^3.0.3"
+  }
+}
